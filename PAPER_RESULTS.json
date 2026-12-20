@@ -1,0 +1,1390 @@
+{
+  "paper": "Eliminating Ongoing Interaction in Long-Running Verification Agents",
+  "scope": "The numbered results are mapped to Lean declarations for their mathematical content. The summaries are guides. The full dependent types in Lean specify the hypotheses, parameters and conclusions.",
+  "root": "PaperResults",
+  "library": "PaperMath",
+  "numbered_results": 50,
+  "results": [
+    {
+      "label": "Theorem 3.1",
+      "title": "Eliminating ongoing interaction",
+      "kind": "numbered_claim",
+      "section": "Main text",
+      "pages": [
+        7
+      ],
+      "related_pages": [
+        5,
+        6
+      ],
+      "targets": [
+        "PaperMath.Bridge.AllFees.theorem_31",
+        "PaperMath.Bridge.AllFees.all_three"
+      ],
+      "locations": {
+        "PaperMath.Bridge.AllFees.theorem_31": "PaperMath/Common/BridgeAllMain.lean#L37",
+        "PaperMath.Bridge.AllFees.all_three": "PaperMath/Common/BridgeFeasible.lean#L30"
+      },
+      "assumptions": "A workflow with matched prices and either branch of the confidence regime in (2.8). The comparisons include worst-world expected fees and the specified pathwise caps.",
+      "equations": [
+        "2.1",
+        "2.2",
+        "2.7",
+        "2.8",
+        "3.1",
+        "3.2"
+      ]
+    },
+    {
+      "label": "Theorem 4.1",
+      "title": "Complete single-block expertise at every confidence",
+      "kind": "numbered_claim",
+      "section": "Main text",
+      "pages": [
+        10,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "targets": [
+        "PaperMath.Bridge.AllFees.theorem_41",
+        "PaperMath.Bridge.AllFees.linear_comparison"
+      ],
+      "locations": {
+        "PaperMath.Bridge.AllFees.theorem_41": "PaperMath/Common/BridgeAllComplete.lean#L18",
+        "PaperMath.Bridge.AllFees.linear_comparison": "PaperMath/Common/BridgeAllComplete.lean#L43"
+      },
+      "assumptions": "One block, full row space, matched prices, and 0 < δ ≤ 1/8. The separate linear construction uses L ≥ ln R.",
+      "equations": [
+        "4.1"
+      ]
+    },
+    {
+      "label": "Proposition 4.2",
+      "title": "Coordinate knowledge",
+      "kind": "numbered_claim",
+      "section": "Main text",
+      "pages": [
+        11,
+        47
+      ],
+      "targets": [
+        "PaperMath.proposition_4_2",
+        "PaperMath.proposition_4_2_boundaries"
+      ],
+      "locations": {
+        "PaperMath.proposition_4_2": "PaperMath/Common/CoordinateCells.lean#L383",
+        "PaperMath.proposition_4_2_boundaries": "PaperMath/Appendix/CoordinatePropositions.lean#L18"
+      },
+      "assumptions": "The subspace is spanned by h distinct coordinate forms. The boundary cases include empty knowledge.",
+      "equations": [
+        "4.3"
+      ]
+    },
+    {
+      "label": "Proposition 4.3",
+      "title": "Sharp envelope at a fixed rank",
+      "kind": "numbered_claim",
+      "section": "Main text",
+      "pages": [
+        11,
+        22
+      ],
+      "targets": [
+        "PaperMath.proposition_4_3",
+        "PaperMath.proposition_4_3_maximum",
+        "PaperMath.CellProof.appendix_A21",
+        "PaperMath.CellProof.appendix_A22"
+      ],
+      "locations": {
+        "PaperMath.proposition_4_3": "PaperMath/Appendix/CoordinatePropositions.lean#L35",
+        "PaperMath.proposition_4_3_maximum": "PaperMath/Appendix/CoordinatePropositions.lean#L51",
+        "PaperMath.CellProof.appendix_A21": "PaperMath/Appendix/ASystematic.lean#L48",
+        "PaperMath.CellProof.appendix_A22": "PaperMath/Appendix/ASliceCosts.lean#L55"
+      },
+      "assumptions": "A binary subspace of dimension h in r coordinates, with 0 ≤ h ≤ r.",
+      "equations": [
+        "4.4",
+        "A.21",
+        "A.22"
+      ]
+    },
+    {
+      "label": "Corollary 4.4",
+      "title": "Separation at equal rank",
+      "kind": "numbered_claim",
+      "section": "Main text",
+      "pages": [
+        11,
+        48
+      ],
+      "targets": [
+        "PaperMath.Bridge.AllFees.corollary_44",
+        "PaperMath.Bridge.AllFees.equation_45"
+      ],
+      "locations": {
+        "PaperMath.Bridge.AllFees.corollary_44": "PaperMath/Common/BridgeAllSeparation.lean#L51",
+        "PaperMath.Bridge.AllFees.equation_45": "PaperMath/Common/BridgeAllSeparation.lean#L33"
+      },
+      "assumptions": "The constructed pair uses equal ranks, a common price and noise model, a positive block count and positive communication price. The statement is asymptotic in the width.",
+      "equations": [
+        "4.5",
+        "F.24"
+      ]
+    },
+    {
+      "label": "Proposition 4.5",
+      "title": "Fixed linear teaching at arbitrary block width",
+      "kind": "numbered_claim",
+      "section": "Main text",
+      "pages": [
+        12,
+        78,
+        79,
+        80
+      ],
+      "targets": [
+        "PaperMath.Bridge.ResidualLesson.proposition_45",
+        "PaperMath.Bridge.ResidualLesson.hypotheses_46"
+      ],
+      "locations": {
+        "PaperMath.Bridge.ResidualLesson.proposition_45": "PaperMath/Common/BridgeKConclusion.lean#L17",
+        "PaperMath.Bridge.ResidualLesson.hypotheses_46": "PaperMath/Common/BridgeKBranches.lean#L64"
+      },
+      "assumptions": "Matched prices, L ≥ ln(R+1), and the proposal bound in (4.6), with separate sufficient conditions. Only the mathematical guarantees are in scope.",
+      "equations": [
+        "4.6",
+        "4.7",
+        "K.10",
+        "K.11",
+        "K.12",
+        "K.13",
+        "K.14",
+        "K.15"
+      ]
+    },
+    {
+      "label": "Lemma A.1",
+      "title": "Prefix bases and kernel projections",
+      "kind": "numbered_claim",
+      "section": "A",
+      "pages": [
+        18
+      ],
+      "related_pages": [
+        6,
+        7
+      ],
+      "targets": [
+        "PaperMath.appendix_A1",
+        "PaperMath.Filtration.matrices"
+      ],
+      "locations": {
+        "PaperMath.appendix_A1": "PaperMath/Appendix/A1.lean#L21",
+        "PaperMath.Filtration.matrices": "PaperMath/Appendix/AMatrices.lean#L48"
+      },
+      "assumptions": "A finite matrix over a field and an ordered assignment of coordinates to stages. Stage indices in Lean start at zero.",
+      "equations": [
+        "2.3",
+        "3.3",
+        "A.1",
+        "A.2"
+      ]
+    },
+    {
+      "label": "Lemma A.2",
+      "title": "Entropy and certificates on saturated cells",
+      "kind": "numbered_claim",
+      "section": "A",
+      "pages": [
+        19
+      ],
+      "related_pages": [
+        6
+      ],
+      "targets": [
+        "PaperMath.appendix_A2",
+        "PaperMath.CellProof.appendix_A6"
+      ],
+      "locations": {
+        "PaperMath.appendix_A2": "PaperMath/Appendix/A2.lean#L18",
+        "PaperMath.CellProof.appendix_A6": "PaperMath/Appendix/AEntropySteps.lean#L67"
+      },
+      "assumptions": "A nonempty saturated cell with normalized nonnegative mass. Zero masses and singleton cells are allowed.",
+      "equations": [
+        "2.5",
+        "A.5",
+        "A.6"
+      ]
+    },
+    {
+      "label": "Lemma A.3",
+      "title": "General bounds for the geometric quantities",
+      "kind": "numbered_claim",
+      "section": "A",
+      "pages": [
+        19,
+        20
+      ],
+      "related_pages": [
+        6
+      ],
+      "targets": [
+        "PaperMath.appendix_A3",
+        "PaperMath.CellProof.appendix_A9"
+      ],
+      "locations": {
+        "PaperMath.appendix_A3": "PaperMath/Appendix/A3.lean#L16",
+        "PaperMath.CellProof.appendix_A9": "PaperMath/Appendix/ACellSteps.lean#L29"
+      },
+      "assumptions": "A binary subspace on r ≥ 1 coordinates. The isolation estimate uses 1 ≤ k ≤ r.",
+      "equations": [
+        "2.6",
+        "A.7",
+        "A.8",
+        "A.9"
+      ]
+    },
+    {
+      "label": "Lemma A.4",
+      "title": "Lifting a teaching subspace",
+      "kind": "numbered_claim",
+      "section": "A",
+      "pages": [
+        20
+      ],
+      "targets": [
+        "PaperMath.appendix_A4",
+        "PaperMath.CellProof.appendix_A12"
+      ],
+      "locations": {
+        "PaperMath.appendix_A4": "PaperMath/Appendix/A4.lean#L15",
+        "PaperMath.CellProof.appendix_A12": "PaperMath/Appendix/ACellSteps.lean#L39"
+      },
+      "assumptions": "A binary knowledge subspace and a common set of information coordinates for its systematic representation.",
+      "equations": [
+        "A.10",
+        "A.11",
+        "A.12"
+      ]
+    },
+    {
+      "label": "Lemma B.1",
+      "title": "Residual-kernel converse",
+      "kind": "numbered_claim",
+      "section": "B",
+      "pages": [
+        24,
+        25
+      ],
+      "targets": [
+        "PaperMath.Observation.Experiment.Ledger.appendix_B1",
+        "PaperMath.Bridge.Residual.appendix_B9"
+      ],
+      "locations": {
+        "PaperMath.Observation.Experiment.Ledger.appendix_B1": "PaperMath/Appendix/B1.lean#L79",
+        "PaperMath.Bridge.Residual.appendix_B9": "PaperMath/Common/BridgeKernelChain.lean#L38"
+      },
+      "assumptions": "A reliable admissible protocol with positive prices and the stated budget, R ≥ 16 and L ≥ ln(R+1). The price comparison uses wL ≥ γ/2.",
+      "equations": [
+        "B.6",
+        "B.7",
+        "B.8",
+        "B.9"
+      ]
+    },
+    {
+      "label": "Lemma B.2",
+      "title": "Scripted-prefix probability comparison",
+      "kind": "numbered_claim",
+      "section": "B",
+      "pages": [
+        25,
+        26,
+        27
+      ],
+      "targets": [
+        "PaperMath.Bridge.ScriptLaw.appendix_B2",
+        "PaperMath.Transcript.Protocol.Rules.appendix_B2"
+      ],
+      "locations": {
+        "PaperMath.Bridge.ScriptLaw.appendix_B2": "PaperMath/Common/BridgeScriptActual.lean#L21",
+        "PaperMath.Transcript.Protocol.Rules.appendix_B2": "PaperMath/Appendix/B2General.lean#L133"
+      },
+      "assumptions": "The protocol ledger, reliability, a fixed input, a target block and a signature. Alternative inputs agree on the past and differ on the current block.",
+      "equations": [
+        "B.10",
+        "B.11",
+        "B.12",
+        "B.13",
+        "B.14",
+        "B.15",
+        "B.16"
+      ]
+    },
+    {
+      "label": "Proposition B.3",
+      "title": "Interactive converse at arbitrary block width",
+      "kind": "numbered_claim",
+      "section": "B",
+      "pages": [
+        27,
+        28,
+        29
+      ],
+      "related_pages": [
+        8
+      ],
+      "targets": [
+        "PaperMath.Observation.Experiment.Ledger.appendix_B3",
+        "PaperMath.Bridge.Selection.appendix_B29"
+      ],
+      "locations": {
+        "PaperMath.Observation.Experiment.Ledger.appendix_B3": "PaperMath/Appendix/B3.lean#L64",
+        "PaperMath.Bridge.Selection.appendix_B29": "PaperMath/Common/BridgeKept.lean#L62"
+      },
+      "assumptions": "Nonempty stages, R ≥ 16, a reliable protocol with positive prices and budget, wL ≥ γ/2, L ≥ ln(R+1), and Φ ≤ L + 2 Tker. The proof splits on K/γ after (B.19).",
+      "threshold_note": "The strict threshold preceding (M.4) uses the remaining case of Proposition B.3 after (B.19). When K/γ ≥ Φ/2^14, (B.18) already holds. The low-fee case K/γ < Φ/2^14 gives the strict inequality. The identity (M.4) and the conclusion of Proposition B.3 hold with this split.",
+      "equations": [
+        "3.5",
+        "B.17",
+        "B.18",
+        "B.19",
+        "B.20",
+        "B.21",
+        "B.22",
+        "B.23",
+        "B.24",
+        "B.25",
+        "B.26",
+        "B.27",
+        "B.28",
+        "B.29",
+        "B.30",
+        "B.31",
+        "B.32",
+        "B.33"
+      ]
+    },
+    {
+      "label": "Proposition B.4",
+      "title": "Combining the two confidence branches",
+      "kind": "numbered_claim",
+      "section": "B",
+      "pages": [
+        29
+      ],
+      "targets": [
+        "PaperMath.Observation.Experiment.Ledger.appendix_B4"
+      ],
+      "locations": {
+        "PaperMath.Observation.Experiment.Ledger.appendix_B4": "PaperMath/Appendix/B4.lean#L14"
+      },
+      "assumptions": "A reliable interactive protocol with the stated budget, nonempty stages, R ≥ 16, positive prices, wL ≥ γ/2 and the confidence regime.",
+      "equations": [
+        "B.34"
+      ]
+    },
+    {
+      "label": "Lemma B.5",
+      "title": "Compatibility with a deterministic expert",
+      "kind": "numbered_claim",
+      "section": "B",
+      "pages": [
+        29,
+        30
+      ],
+      "targets": [
+        "PaperMath.Bridge.Dual.appendix_B5",
+        "PaperMath.Observation.Experiment.appendix_B5"
+      ],
+      "locations": {
+        "PaperMath.Bridge.Dual.appendix_B5": "PaperMath/Common/BridgeDualConclusion.lean#L64",
+        "PaperMath.Observation.Experiment.appendix_B5": "PaperMath/Appendix/B5.lean#L80"
+      },
+      "assumptions": "The deterministic-expert specialization, with histories compared up to the common stopping event before feedback on the target.",
+      "equations": [
+        "B.35",
+        "B.36",
+        "B.37"
+      ]
+    },
+    {
+      "label": "Proposition B.6",
+      "title": "Bounded blocks and the first failure",
+      "kind": "numbered_claim",
+      "section": "B",
+      "pages": [
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "targets": [
+        "PaperMath.Bridge.ViewTest.Opening.EndView.actual_lower",
+        "PaperMath.BoundedBlock.appendix_B6_upper",
+        "PaperMath.Observation.appendix_B59",
+        "PaperMath.Bridge.ViewTest.PairLaw.appendix_B49",
+        "PaperMath.Bridge.ViewTest.PairLaw.appendix_B50",
+        "PaperMath.Bridge.ViewTest.PairLaw.local_bound",
+        "PaperMath.Bridge.ViewTest.Opening.EndView.appendix_B51_extended"
+      ],
+      "locations": {
+        "PaperMath.Bridge.ViewTest.Opening.EndView.actual_lower": "PaperMath/Common/BridgeViewAllLower.lean#L85",
+        "PaperMath.BoundedBlock.appendix_B6_upper": "PaperMath/Appendix/B6.lean#L32",
+        "PaperMath.Observation.appendix_B59": "PaperMath/Appendix/B6Lower.lean#L53",
+        "PaperMath.Bridge.ViewTest.PairLaw.appendix_B49": "PaperMath/Common/BridgeViewPairChain.lean#L47",
+        "PaperMath.Bridge.ViewTest.PairLaw.appendix_B50": "PaperMath/Common/BridgeViewPairChain.lean#L75",
+        "PaperMath.Bridge.ViewTest.PairLaw.local_bound": "PaperMath/Common/BridgeViewPairLower.lean#L25",
+        "PaperMath.Bridge.ViewTest.Opening.EndView.appendix_B51_extended": "PaperMath/Common/BridgeViewExtended.lean#L54"
+      },
+      "assumptions": "All stage widths are at most four and L ≥ 8 ln(R+1). The lower bound uses wL ≥ γ/2. The strategy and fee upper bound have the price assumptions in their respective types.",
+      "equations": [
+        "B.38",
+        "B.39",
+        "B.40",
+        "B.41",
+        "B.42",
+        "B.43",
+        "B.44",
+        "B.45",
+        "B.46",
+        "B.47",
+        "B.48",
+        "B.49",
+        "B.50",
+        "B.51",
+        "B.52",
+        "B.53",
+        "B.54",
+        "B.55",
+        "B.56",
+        "B.57",
+        "B.58",
+        "B.59"
+      ]
+    },
+    {
+      "label": "Proposition B.7",
+      "title": "Nullity-dependent converse",
+      "kind": "numbered_claim",
+      "section": "B",
+      "pages": [
+        35
+      ],
+      "targets": [
+        "PaperMath.Bridge.Nullity.comparison",
+        "PaperMath.Observation.Experiment.Ledger.appendix_B7"
+      ],
+      "locations": {
+        "PaperMath.Bridge.Nullity.comparison": "PaperMath/Common/BridgeNullity.lean#L44",
+        "PaperMath.Observation.Experiment.Ledger.appendix_B7": "PaperMath/Appendix/B7.lean#L42"
+      },
+      "assumptions": "The nullity-dependent confidence hypothesis and wL ≥ γ/2. The initial-teaching comparison additionally uses the stated proposal bound.",
+      "equations": [
+        "B.60",
+        "B.61"
+      ]
+    },
+    {
+      "label": "Lemma C.1",
+      "title": "Risk and length of a candidate test",
+      "kind": "numbered_claim",
+      "section": "C",
+      "pages": [
+        35,
+        36,
+        37
+      ],
+      "targets": [
+        "PaperMath.CandidateVerifier.appendix_C1",
+        "PaperMath.CandidateVerifier.appendix_C1_linear_menu"
+      ],
+      "locations": {
+        "PaperMath.CandidateVerifier.appendix_C1": "PaperMath/Appendix/C1.lean#L43",
+        "PaperMath.CandidateVerifier.appendix_C1_linear_menu": "PaperMath/Appendix/C1.lean#L91"
+      },
+      "assumptions": "A candidate in a nonsingleton cell, a capped feasible certificate, noise in [1/8, 3/8] and integer height at least one.",
+      "equations": [
+        "C.1",
+        "C.2",
+        "C.3",
+        "C.4",
+        "C.5",
+        "C.6",
+        "C.7",
+        "C.8",
+        "C.9",
+        "C.10",
+        "C.11"
+      ]
+    },
+    {
+      "label": "Corollary C.2",
+      "title": "Retries and fallback",
+      "kind": "numbered_claim",
+      "section": "C",
+      "pages": [
+        37,
+        38
+      ],
+      "targets": [
+        "PaperMath.C2.appendix_C2",
+        "PaperMath.C2.appendix_C2_singleton",
+        "PaperMath.C2.appendix_C12"
+      ],
+      "locations": {
+        "PaperMath.C2.appendix_C2": "PaperMath/Appendix/C2.lean#L22",
+        "PaperMath.C2.appendix_C2_singleton": "PaperMath/Appendix/C2.lean#L94",
+        "PaperMath.C2.appendix_C12": "PaperMath/Common/C2Draws.lean#L51"
+      },
+      "assumptions": "Uniform certificate-mass bound, the stated dimension and confidence conditions, and admissible noise. The singleton case has a separate target.",
+      "equations": [
+        "C.12",
+        "C.13",
+        "C.14",
+        "C.15"
+      ]
+    },
+    {
+      "label": "Lemma D.1",
+      "title": "Covering by translates",
+      "kind": "numbered_claim",
+      "section": "D",
+      "pages": [
+        38,
+        39
+      ],
+      "targets": [
+        "PaperMath.appendix_D1",
+        "PaperMath.appendix_D1_singleton"
+      ],
+      "locations": {
+        "PaperMath.appendix_D1": "PaperMath/Appendix/D1.lean#L108",
+        "PaperMath.appendix_D1_singleton": "PaperMath/Appendix/D1.lean#L155"
+      },
+      "assumptions": "A full-row-rank binary representation of the knowledge subspace, using a saturated cell and its good roots. The singleton case is treated separately.",
+      "equations": [
+        "D.1"
+      ]
+    },
+    {
+      "label": "Proposition D.2",
+      "title": "Initial teaching from the record",
+      "kind": "numbered_claim",
+      "section": "D",
+      "pages": [
+        40
+      ],
+      "related_pages": [
+        9
+      ],
+      "targets": [
+        "PaperMath.D2.appendix_D2",
+        "PaperMath.Bridge.Limited.bounded_main"
+      ],
+      "locations": {
+        "PaperMath.D2.appendix_D2": "PaperMath/Appendix/D2.lean#L248",
+        "PaperMath.Bridge.Limited.bounded_main": "PaperMath/Common/BridgeProduct.lean#L39"
+      },
+      "assumptions": "Nonempty blocks, R ≥ 16, admissible noise, the matched price inequalities and the confidence regime.",
+      "equations": [
+        "3.8",
+        "D.4",
+        "D.5"
+      ]
+    },
+    {
+      "label": "Proposition E.1",
+      "title": "Fixed linear teaching",
+      "kind": "numbered_claim",
+      "section": "E",
+      "pages": [
+        41,
+        42
+      ],
+      "targets": [
+        "PaperMath.Observation.Experiment.Ledger.appendix_E1",
+        "PaperMath.Bridge.EqualLabels.appendix_E6"
+      ],
+      "locations": {
+        "PaperMath.Observation.Experiment.Ledger.appendix_E1": "PaperMath/Appendix/E1.lean#L76",
+        "PaperMath.Bridge.EqualLabels.appendix_E6": "PaperMath/Common/BridgeLabelSum.lean#L31"
+      },
+      "assumptions": "An admissible initial linear label within the expert row space, reliability and budget, matched prices and the confidence regime.",
+      "equations": [
+        "E.1",
+        "E.2",
+        "E.3",
+        "E.4",
+        "E.5",
+        "E.6"
+      ]
+    },
+    {
+      "label": "Proposition F.1",
+      "title": "Approximation by lifted checks",
+      "kind": "numbered_claim",
+      "section": "F",
+      "pages": [
+        49,
+        50,
+        51
+      ],
+      "targets": [
+        "PaperMath.Bridge.appendix_F1",
+        "PaperMath.Fees.Workflow.proposal_chain"
+      ],
+      "locations": {
+        "PaperMath.Bridge.appendix_F1": "PaperMath/Common/BridgeFixed.lean#L26",
+        "PaperMath.Fees.Workflow.proposal_chain": "PaperMath/Appendix/FNullityPrices.lean#L39"
+      },
+      "assumptions": "The access bound and stage lifts specified by the workflow. The result concerns the labels, risk, fees and observation cap.",
+      "equations": [
+        "F.25",
+        "F.26",
+        "F.27",
+        "F.28",
+        "F.29",
+        "F.30",
+        "F.31"
+      ]
+    },
+    {
+      "label": "Corollary F.2",
+      "title": "Masked checks at equal rank",
+      "kind": "numbered_claim",
+      "section": "F",
+      "pages": [
+        51,
+        52,
+        53,
+        54
+      ],
+      "targets": [
+        "PaperMath.Bridge.coded",
+        "PaperMath.BCH.appendix_F2",
+        "PaperMath.Observation.Experiment.Ledger.appendix_F46"
+      ],
+      "locations": {
+        "PaperMath.Bridge.coded": "PaperMath/Common/BridgeBCH.lean#L16",
+        "PaperMath.BCH.appendix_F2": "PaperMath/Appendix/F2.lean#L71",
+        "PaperMath.Observation.Experiment.Ledger.appendix_F46": "PaperMath/Common/MissingFees.lean#L52"
+      },
+      "assumptions": "The specified coded and coordinate families for r ≥ 256 and m ≥ 1, with their common calibration. Only the mathematical comparisons are included.",
+      "equations": [
+        "F.32",
+        "F.33",
+        "F.34",
+        "F.35",
+        "F.36",
+        "F.37",
+        "F.38",
+        "F.39",
+        "F.40",
+        "F.41",
+        "F.42",
+        "F.43",
+        "F.44",
+        "F.45",
+        "F.46"
+      ]
+    },
+    {
+      "label": "Corollary F.3",
+      "title": "When residual experiments determine the fee",
+      "kind": "numbered_claim",
+      "section": "F",
+      "pages": [
+        54,
+        55
+      ],
+      "targets": [
+        "PaperMath.Cubic.appendix_F3",
+        "PaperMath.Cubic.Data.appendix_F54"
+      ],
+      "locations": {
+        "PaperMath.Cubic.appendix_F3": "PaperMath/Appendix/F3.lean#L93",
+        "PaperMath.Cubic.Data.appendix_F54": "PaperMath/Appendix/F3.lean#L43"
+      },
+      "assumptions": "The coordinate family with n = 2^a and integer a ≥ 10, and its stipulated noise, confidence and price parameters.",
+      "equations": [
+        "F.48",
+        "F.49",
+        "F.50",
+        "F.51",
+        "F.52",
+        "F.53",
+        "F.54"
+      ]
+    },
+    {
+      "label": "Lemma G.1",
+      "title": "Weighted Hamming balls",
+      "kind": "numbered_claim",
+      "section": "G",
+      "pages": [
+        56
+      ],
+      "targets": [
+        "PaperMath.appendix_G1",
+        "PaperMath.Packing.appendix_G3_G5"
+      ],
+      "locations": {
+        "PaperMath.appendix_G1": "PaperMath/Appendix/G1.lean#L34",
+        "PaperMath.Packing.appendix_G3_G5": "PaperMath/Appendix/GPackingDetails.lean#L59"
+      },
+      "assumptions": "A binary linear subspace and a feasible nonnegative certificate for the zero root.",
+      "equations": [
+        "G.1",
+        "G.2",
+        "G.3",
+        "G.4",
+        "G.5"
+      ]
+    },
+    {
+      "label": "Proposition H.1",
+      "title": "Uniform-prior information bound",
+      "kind": "numbered_claim",
+      "section": "H",
+      "pages": [
+        57,
+        58
+      ],
+      "targets": [
+        "PaperMath.Bridge.Report.appendix_H1",
+        "PaperMath.Acquisition.appendix_H2"
+      ],
+      "locations": {
+        "PaperMath.Bridge.Report.appendix_H1": "PaperMath/Common/BridgeReportCost.lean#L44",
+        "PaperMath.Acquisition.appendix_H2": "PaperMath/Appendix/H1.lean#L39"
+      },
+      "assumptions": "R ≥ 16, arbitrary linear expertise, positive prices and 0 < δ ≤ 1/8. The uniform prior is used to lower-bound worst-world fees.",
+      "equations": [
+        "H.1",
+        "H.2",
+        "H.3",
+        "H.4",
+        "H.5",
+        "H.6",
+        "H.7",
+        "H.8",
+        "H.9"
+      ]
+    },
+    {
+      "label": "Proposition H.2",
+      "title": "Singleton stages without expertise",
+      "kind": "numbered_claim",
+      "section": "H",
+      "pages": [
+        59,
+        60,
+        61,
+        62
+      ],
+      "targets": [
+        "PaperMath.Bridge.Private.equality",
+        "PaperMath.Bridge.Single.conditional_lower"
+      ],
+      "locations": {
+        "PaperMath.Bridge.Private.equality": "PaperMath/Common/PrivateSingleton.lean#L18",
+        "PaperMath.Bridge.Single.conditional_lower": "PaperMath/Common/BridgeSingleLower.lean#L65"
+      },
+      "assumptions": "A zero record and 0 < δ ≤ 1/8. The two-sided observation bounds also assume singleton stages.",
+      "equations": [
+        "H.11",
+        "H.12",
+        "H.13",
+        "H.14",
+        "H.15",
+        "H.16",
+        "H.17",
+        "H.18",
+        "H.19",
+        "H.20",
+        "H.21",
+        "H.22"
+      ]
+    },
+    {
+      "label": "Proposition H.3",
+      "title": "Single-block acquisition trade-off",
+      "kind": "numbered_claim",
+      "section": "H",
+      "pages": [
+        62,
+        63
+      ],
+      "targets": [
+        "PaperMath.Acquisition.proposition_H3",
+        "PaperMath.Bridge.Confidence.below_sqrt"
+      ],
+      "locations": {
+        "PaperMath.Acquisition.proposition_H3": "PaperMath/Appendix/H3.lean#L46",
+        "PaperMath.Bridge.Confidence.below_sqrt": "PaperMath/Common/BridgeConfidenceFamily.lean#L55"
+      },
+      "assumptions": "The primitive-coordinate observation model on one block, the stated risk and lower price bound. Family statements use the displayed eventual hypotheses.",
+      "equations": [
+        "H.23",
+        "H.24",
+        "H.25",
+        "H.26"
+      ]
+    },
+    {
+      "label": "Corollary H.4",
+      "title": "Threshold for dropping the acquisition term",
+      "kind": "numbered_claim",
+      "section": "H",
+      "pages": [
+        63,
+        64
+      ],
+      "targets": [
+        "PaperMath.Acquisition.appendix_H4",
+        "PaperMath.Bridge.Confidence.necessary_family"
+      ],
+      "locations": {
+        "PaperMath.Acquisition.appendix_H4": "PaperMath/Appendix/H4.lean#L42",
+        "PaperMath.Bridge.Confidence.necessary_family": "PaperMath/Common/BridgeConfidenceFamily.lean#L31"
+      },
+      "assumptions": "Complete expertise in one block, the price and confidence range in the corresponding theorem, and the stated uniform factor in the necessity direction.",
+      "equations": []
+    },
+    {
+      "label": "Proposition I.1",
+      "title": "Missing-coordinate lower bound",
+      "kind": "numbered_claim",
+      "section": "I",
+      "pages": [
+        64
+      ],
+      "targets": [
+        "PaperMath.Observation.Experiment.Ledger.appendix_I1",
+        "PaperMath.Observation.Experiment.OneBlock.exact_I2"
+      ],
+      "locations": {
+        "PaperMath.Observation.Experiment.Ledger.appendix_I1": "PaperMath/Appendix/I1.lean#L112",
+        "PaperMath.Observation.Experiment.OneBlock.exact_I2": "PaperMath/Appendix/ISubmission.lean#L69"
+      },
+      "assumptions": "The record reads only a subset of the coordinates, with pointwise reliability and 0 < δ < 1/2.",
+      "equations": [
+        "I.1",
+        "I.2",
+        "I.3"
+      ]
+    },
+    {
+      "label": "Lemma I.2",
+      "title": "Address function and fixed linear information",
+      "kind": "numbered_claim",
+      "section": "I",
+      "pages": [
+        65
+      ],
+      "targets": [
+        "PaperMath.AddressFunction.appendix_I2"
+      ],
+      "locations": {
+        "PaperMath.AddressFunction.appendix_I2": "PaperMath/Appendix/I2.lean#L90"
+      },
+      "assumptions": "An address of k ≥ 1 bits and exact recovery at every input. The nonadaptive record is linear.",
+      "equations": [
+        "I.7"
+      ]
+    },
+    {
+      "label": "Lemma J.1",
+      "title": "Correction followed by verification",
+      "kind": "numbered_claim",
+      "section": "J",
+      "pages": [
+        67,
+        68
+      ],
+      "targets": [
+        "PaperMath.Bridge.Full.lemma_J1",
+        "PaperMath.Correction.appendix_J7_actual"
+      ],
+      "locations": {
+        "PaperMath.Bridge.Full.lemma_J1": "PaperMath/Common/BridgeJCorrection.lean#L41",
+        "PaperMath.Correction.appendix_J7_actual": "PaperMath/Common/CorrectionReach.lean#L25"
+      },
+      "assumptions": "The stated single-block model, R ≥ 16, 0 < δ ≤ 1/8, a full-row-rank check matrix and its correction and certificate hypotheses.",
+      "equations": [
+        "J.4",
+        "J.5",
+        "J.6",
+        "J.7",
+        "J.8"
+      ]
+    },
+    {
+      "label": "Lemma J.2",
+      "title": "Finite checks at low confidence",
+      "kind": "numbered_claim",
+      "section": "J",
+      "pages": [
+        68,
+        69
+      ],
+      "targets": [
+        "PaperMath.Bridge.Full.whole_branch",
+        "PaperMath.Correction.appendix_J2"
+      ],
+      "locations": {
+        "PaperMath.Bridge.Full.whole_branch": "PaperMath/Common/BridgeJLow.lean#L59",
+        "PaperMath.Correction.appendix_J2": "PaperMath/Appendix/J2.lean#L53"
+      },
+      "assumptions": "The complete single-block setting of Theorem 4.1, with the whole-word and random-check cases distinguished.",
+      "equations": [
+        "J.9",
+        "J.10",
+        "J.11",
+        "J.12",
+        "J.13",
+        "J.14",
+        "J.15",
+        "J.16"
+      ]
+    },
+    {
+      "label": "Lemma J.3",
+      "title": "Exact bounded-distance decoding",
+      "kind": "numbered_claim",
+      "section": "J",
+      "pages": [
+        70,
+        71
+      ],
+      "targets": [
+        "PaperMath.PowerLocator.appendix_J3",
+        "PaperMath.PowerLocator.unique_coefficients"
+      ],
+      "locations": {
+        "PaperMath.PowerLocator.appendix_J3": "PaperMath/Appendix/J3.lean#L119",
+        "PaperMath.PowerLocator.unique_coefficients": "PaperMath/Common/PowerSystem.lean#L26"
+      },
+      "assumptions": "A binary extension field, distinct nonzero evaluation points and the specified power checks and radius.",
+      "equations": [
+        "J.17",
+        "J.18",
+        "J.19",
+        "J.20",
+        "J.21",
+        "J.22",
+        "J.23"
+      ]
+    },
+    {
+      "label": "Proposition J.4",
+      "title": "Acquisition with a rank-limited expert",
+      "kind": "numbered_claim",
+      "section": "J",
+      "pages": [
+        75,
+        76
+      ],
+      "targets": [
+        "PaperMath.Observation.Experiment.Ledger.appendix_J4",
+        "PaperMath.Observation.Experiment.Ledger.appendix_J44_joint"
+      ],
+      "locations": {
+        "PaperMath.Observation.Experiment.Ledger.appendix_J4": "PaperMath/Appendix/J4.lean#L54",
+        "PaperMath.Observation.Experiment.Ledger.appendix_J44_joint": "PaperMath/Common/RankMean.lean#L42"
+      },
+      "assumptions": "One block of r ≥ 16 coordinates in the record model with the rank and observation hypotheses of the proposition.",
+      "equations": [
+        "J.44"
+      ]
+    },
+    {
+      "label": "Corollary J.5",
+      "title": "Constant-confidence cost at sublinear rank",
+      "kind": "numbered_claim",
+      "section": "J",
+      "pages": [
+        76
+      ],
+      "targets": [
+        "PaperMath.Bridge.appendix_J5",
+        "PaperMath.Bridge.Full.appendix_J45_threshold"
+      ],
+      "locations": {
+        "PaperMath.Bridge.appendix_J5": "PaperMath/Common/BridgeNoLesson.lean#L63",
+        "PaperMath.Bridge.Full.appendix_J45_threshold": "PaperMath/Common/BridgeJConstant.lean#L65"
+      },
+      "assumptions": "Fixed 0 < ε < 1, δ = 1/8 and the stated sublinear bound on expert rank, for sufficiently large block width.",
+      "equations": [
+        "J.45",
+        "J.46"
+      ]
+    },
+    {
+      "label": "Lemma K.1",
+      "title": "Residual characterization of linear teaching",
+      "kind": "numbered_claim",
+      "section": "K",
+      "pages": [
+        76,
+        77,
+        78,
+        97
+      ],
+      "targets": [
+        "PaperMath.appendix_K1",
+        "PaperMath.ResidualChecks.matrix_K8"
+      ],
+      "locations": {
+        "PaperMath.appendix_K1": "PaperMath/Appendix/K1.lean#L125",
+        "PaperMath.ResidualChecks.matrix_K8": "PaperMath/Common/ResidualMatrix.lean#L46"
+      },
+      "assumptions": "A binary knowledge subspace. The construction uses independent check rows and rational certificates, including the low-dimensional cases.",
+      "equations": [
+        "K.1",
+        "K.2",
+        "K.3",
+        "K.4",
+        "K.5",
+        "K.6",
+        "K.7",
+        "K.8",
+        "K.9",
+        "N.11"
+      ]
+    },
+    {
+      "label": "Lemma L.1",
+      "title": "Cycle certificates and boundary checks",
+      "kind": "numbered_claim",
+      "section": "L",
+      "pages": [
+        80,
+        81
+      ],
+      "targets": [
+        "PaperMath.Graph.appendix_L1",
+        "PaperMath.Graph.equation_L3_boundary"
+      ],
+      "locations": {
+        "PaperMath.Graph.appendix_L1": "PaperMath/Appendix/L1.lean#L14",
+        "PaperMath.Graph.equation_L3_boundary": "PaperMath/Common/GraphBoundaryRows.lean#L19"
+      },
+      "assumptions": "The finite graph and incidence representation with the girth and sparsity hypotheses of the lemma.",
+      "equations": [
+        "L.1",
+        "L.2",
+        "L.3"
+      ]
+    },
+    {
+      "label": "Lemma L.2",
+      "title": "Existence of high-girth graph inputs",
+      "kind": "numbered_claim",
+      "section": "L",
+      "pages": [
+        81,
+        82
+      ],
+      "targets": [
+        "PaperMath.Graph.appendix_L2",
+        "PaperMath.Graph.equation_L7"
+      ],
+      "locations": {
+        "PaperMath.Graph.appendix_L2": "PaperMath/Appendix/L2.lean#L59",
+        "PaperMath.Graph.equation_L7": "PaperMath/Common/GraphSurvival.lean#L21"
+      },
+      "assumptions": "An integer vertex parameter n ≥ 14^16.",
+      "equations": [
+        "L.4",
+        "L.5",
+        "L.6",
+        "L.7",
+        "L.8"
+      ]
+    },
+    {
+      "label": "Proposition L.3",
+      "title": "Single-block graph records",
+      "kind": "numbered_claim",
+      "section": "L",
+      "pages": [
+        82,
+        83,
+        85,
+        94
+      ],
+      "targets": [
+        "PaperMath.Graph.appendix_L3",
+        "PaperMath.Bridge.equation_L16"
+      ],
+      "locations": {
+        "PaperMath.Graph.appendix_L3": "PaperMath/Appendix/L3.lean#L16",
+        "PaperMath.Bridge.equation_L16": "PaperMath/Common/BridgeGraphInfimum.lean#L15"
+      },
+      "assumptions": "One member of the high-girth family and the calibrated single-block parameters.",
+      "equations": [
+        "L.9",
+        "L.10",
+        "L.11",
+        "L.12",
+        "L.13",
+        "L.14",
+        "L.15",
+        "L.16",
+        "N.5"
+      ]
+    },
+    {
+      "label": "Corollary L.4",
+      "title": "Graph records under arbitrary past masks",
+      "kind": "numbered_claim",
+      "section": "L",
+      "pages": [
+        84,
+        85,
+        95
+      ],
+      "targets": [
+        "PaperMath.Graph.appendix_L4",
+        "PaperMath.Bridge.equation_L23"
+      ],
+      "locations": {
+        "PaperMath.Graph.appendix_L4": "PaperMath/Appendix/L4.lean#L16",
+        "PaperMath.Bridge.equation_L23": "PaperMath/Common/BridgeGraphMasked.lean#L38"
+      },
+      "assumptions": "A positive number of graph blocks, with the stipulated row bases, past-coordinate masks and common calibration.",
+      "equations": [
+        "L.18",
+        "L.19",
+        "L.20",
+        "L.21",
+        "L.22",
+        "L.23",
+        "N.6",
+        "N.7"
+      ]
+    },
+    {
+      "label": "Lemma L.5",
+      "title": "A correction sketch for partial records",
+      "kind": "numbered_claim",
+      "section": "L",
+      "pages": [
+        85,
+        86,
+        87
+      ],
+      "targets": [
+        "PaperMath.Graph.appendix_L5",
+        "PaperMath.Graph.rational_witness_L5"
+      ],
+      "locations": {
+        "PaperMath.Graph.appendix_L5": "PaperMath/Appendix/L5.lean#L44",
+        "PaperMath.Graph.rational_witness_L5": "PaperMath/Common/GraphFixedDraw.lean#L28"
+      },
+      "assumptions": "The stated high-girth incidence matrix, boundary checks, permitted noise and 0 < δ ≤ 1/8. Rational witnesses use rational noise.",
+      "equations": [
+        "L.24",
+        "L.25",
+        "L.26",
+        "L.27",
+        "L.28",
+        "L.29",
+        "L.30",
+        "L.31",
+        "L.32",
+        "L.33"
+      ]
+    },
+    {
+      "label": "Lemma L.6",
+      "title": "Execution of the graph correction proposal",
+      "kind": "numbered_claim",
+      "section": "L",
+      "pages": [
+        87,
+        88
+      ],
+      "targets": [
+        "PaperMath.Bridge.equation_L34",
+        "PaperMath.Graph.appendix_L6"
+      ],
+      "locations": {
+        "PaperMath.Bridge.equation_L34": "PaperMath/Common/BridgeGraphExactFee.lean#L15",
+        "PaperMath.Graph.appendix_L6": "PaperMath/Appendix/L6.lean#L45"
+      },
+      "assumptions": "The preceding graph sketch and its accuracy and certificate conditions, with the stated retry and fallback policy.",
+      "equations": [
+        "L.34",
+        "L.35",
+        "L.36"
+      ]
+    },
+    {
+      "label": "Lemma L.7",
+      "title": "Two graph lower bounds at every confidence",
+      "kind": "numbered_claim",
+      "section": "L",
+      "pages": [
+        88,
+        89
+      ],
+      "targets": [
+        "PaperMath.Bridge.equation_L37",
+        "PaperMath.Graph.appendix_L7"
+      ],
+      "locations": {
+        "PaperMath.Bridge.equation_L37": "PaperMath/Common/BridgeGraphLower.lean#L20",
+        "PaperMath.Graph.appendix_L7": "PaperMath/Appendix/L7.lean#L35"
+      },
+      "assumptions": "The graph inputs and 0 < δ ≤ 1/8, with the indicated lower price bound for the joint estimate.",
+      "equations": [
+        "L.37",
+        "L.38",
+        "L.39",
+        "L.40",
+        "L.41",
+        "L.42",
+        "L.43",
+        "L.44",
+        "L.45"
+      ]
+    },
+    {
+      "label": "Theorem L.8",
+      "title": "Graph-parity fees at every confidence",
+      "kind": "numbered_claim",
+      "section": "L",
+      "pages": [
+        89,
+        90,
+        95
+      ],
+      "related_pages": [
+        10
+      ],
+      "targets": [
+        "PaperMath.Bridge.selected_L46",
+        "PaperMath.Graph.appendix_L8"
+      ],
+      "locations": {
+        "PaperMath.Bridge.selected_L46": "PaperMath/Common/BridgeGraphScale.lean#L16",
+        "PaperMath.Graph.appendix_L8": "PaperMath/Appendix/L8.lean#L60"
+      },
+      "assumptions": "One high-girth graph block, matched prices and 0 < δ ≤ 1/8.",
+      "equations": [
+        "4.2",
+        "L.46",
+        "L.47",
+        "L.48",
+        "N.8"
+      ]
+    },
+    {
+      "label": "Lemma M.1",
+      "title": "Accounting on a retained event",
+      "kind": "numbered_claim",
+      "section": "M",
+      "pages": [
+        90
+      ],
+      "related_pages": [
+        8
+      ],
+      "targets": [
+        "PaperMath.Bridge.Retention.Source.appendix_M1",
+        "PaperMath.RetainedAccounting.appendix_M1_entropy_accounting"
+      ],
+      "locations": {
+        "PaperMath.Bridge.Retention.Source.appendix_M1": "PaperMath/Common/BridgeRetainConclusion.lean#L34",
+        "PaperMath.RetainedAccounting.appendix_M1_entropy_accounting": "PaperMath/Appendix/M1.lean#L61"
+      },
+      "assumptions": "A uniform binary world, a finite bound on retained signatures, and the specified admissible cells and support property. No extra independence after conditioning is assumed.",
+      "equations": [
+        "3.7",
+        "M.1",
+        "M.2",
+        "M.3"
+      ]
+    },
+    {
+      "label": "Proposition N.1",
+      "title": "Bounded-arity parity observations",
+      "kind": "numbered_claim",
+      "section": "N",
+      "pages": [
+        48,
+        96
+      ],
+      "targets": [
+        "PaperMath.Sensors.appendix_N1",
+        "PaperMath.LocalParity.appendix_N1"
+      ],
+      "locations": {
+        "PaperMath.Sensors.appendix_N1": "PaperMath/Common/SensorMain.lean#L49",
+        "PaperMath.LocalParity.appendix_N1": "PaperMath/Appendix/N1.lean#L58"
+      },
+      "assumptions": "A finite menu retaining the primitive coordinate tools, arity bound s ≥ 1, matched prices and the confidence regime.",
+      "equations": [
+        "N.10"
+      ]
+    },
+    {
+      "label": "Proposition N.2",
+      "title": "Common mathematical guarantees for the constructions",
+      "kind": "numbered_claim",
+      "section": "N",
+      "pages": [
+        48,
+        49,
+        96,
+        97
+      ],
+      "targets": [
+        "PaperMath.Bridge.CostTable.appendix_N2"
+      ],
+      "locations": {
+        "PaperMath.Bridge.CostTable.appendix_N2": "PaperMath/Common/BridgeRoundedTable.lean#L54"
+      },
+      "assumptions": "Matched prices and the confidence regime. Includes feasible witnesses, risk, observation and fee guarantees. Running time and bit complexity are outside this artifact.",
+      "equations": []
+    },
+    {
+      "label": "Proposition N.3",
+      "title": "Unanchored relational calibration",
+      "kind": "numbered_claim",
+      "section": "N",
+      "pages": [
+        98,
+        99
+      ],
+      "targets": [
+        "PaperMath.Bridge.cost_N3",
+        "PaperMath.Relational.uniform_limits"
+      ],
+      "locations": {
+        "PaperMath.Bridge.cost_N3": "PaperMath/Common/BridgeExamples.lean#L54",
+        "PaperMath.Relational.uniform_limits": "PaperMath/Common/ForestUniform.lean#L32"
+      },
+      "assumptions": "The balanced-forest and tree constructions with the stated masks and positive block counts, including the uniform family hypotheses.",
+      "equations": [
+        "N.12",
+        "N.13",
+        "N.14",
+        "N.15",
+        "N.16",
+        "N.17"
+      ]
+    }
+  ]
+}

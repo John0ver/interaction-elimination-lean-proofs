@@ -1,0 +1,3 @@
+# Keep Lean sources and checksums byte-identical on all hosts.
+* -text
+*.zip binary

@@ -1,0 +1,14 @@
+.lake/
+fresh_audit/
+__pycache__/
+*.py[cod]
+*.olean
+*.olean.*
+*.ilean
+*.trace
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
